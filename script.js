@@ -11,9 +11,9 @@ const LINKS = {
 // note: the short label beside each project
 const PROJECTS = [
   {name:"Shop back-end", note:"Back-end, in progress", text:"A system to help shops manage products, stock and sales. Product search and stock lists work now, and sales come next.", tools:"Now: JavaScript, Node.js. Planned: Express, PostgreSQL, React", url:"https://github.com/RamzyCodes101/shop-backend"},
+  {name:"East Legon Innovation Hub", note:"Training centre website", text:"A website for a training centre in Accra that teaches young people digital skills. Visitors can explore each programme and apply online.", tools:"React, TypeScript, Tailwind CSS, Vite", url:"https://www.eastlegoninnovationhub.org/"},
   {name:"Rare Sportswear", note:"Online store", text:"An online store for sportswear, with product pages and checkout.", tools:"WordPress, WooCommerce", url:""},
   {name:"Ayos", note:"NGO website", text:"A website for an NGO that finds young sports talent in schools.", tools:"WordPress, Elementor", url:""},
-  {name:"Susu Calculator", note:"JavaScript program", text:"A program for a susu group. It works out the total pot, active and inactive members, and who has contributed the most.", tools:"JavaScript", url:"https://github.com/RamzyCodes101/Susu-Calculator"},
   {name:"Fashinova", note:"Online store", text:"A fashion store with product pages, a shopping bag and Paystack checkout.", tools:"Next.js, React, TypeScript, Tailwind CSS, Paystack", url:"https://github.com/RamzyCodes101/Fashinova"}
 ];
 const MORE = [
