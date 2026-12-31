@@ -1,0 +1,84 @@
+:root{
+  --bg:#edf0f5; --ink:#141a2e; --soft:#525b75; --line:#c6cedd;
+  --blue:#2340d8; --yellow:#ffc94d;
+  --panel:#141a2e; --panel-ink:#dfe5f5; --panel-soft:#a3adc9; --panel-line:#3b4566;
+}
+[data-theme=dark]{--bg:#10141f;--ink:#e8ecf6;--soft:#a0a9c0;--line:#2f384f;--blue:#94a7ff;--panel:#1a2136}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,.wrap{max-width:1120px;margin:auto;padding:0 32px}
+p{margin:0 0 14px;max-width:62ch}
+h1,h2,h3{line-height:1.1;text-wrap:balance}
+h2{font-size:34px;letter-spacing:-.025em;margin:0 0 12px}
+h3{font-size:23px;letter-spacing:-.012em;margin:0 0 8px}
+section{padding:72px 0 0}
+
+/* Top bar */
+.top{display:flex;align-items:center;gap:24px;padding-top:24px;padding-bottom:24px}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-right:auto}
+.top nav a{color:var(--ink);text-decoration:none;padding:4px 0}
+.top nav a:hover{color:var(--blue);text-decoration:underline}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);font:inherit;font-size:15px;padding:7px 13px;border-radius:6px;cursor:pointer;white-space:nowrap}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:44px}
+h1{font-size:clamp(42px,5.4vw,66px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:0 0 22px}
+.hero .lead{font-size:21px;line-height:1.45}
+.hero .also{color:var(--soft)}
+
+/* Terminal */
+.term{background:var(--panel);color:var(--panel-ink);border-radius:10px;padding:22px;font:400 14.5px/1.65 "JetBrains Mono",ui-monospace,monospace}
+#out{height:216px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.ask{display:flex;gap:10px;margin-top:10px}
+.ask label,.cmd{color:var(--yellow)}
+.ask input{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;font-size:16px;padding:0}
+.ask input::placeholder{color:var(--panel-soft)}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.keys button{background:none;border:1px solid var(--panel-line);color:var(--panel-ink);font:inherit;font-size:13px;border-radius:5px;padding:7px 11px;cursor:pointer}
+.keys button:hover{border-color:var(--yellow)}
+
+.label{color:var(--soft);font-weight:500;font-size:15px;padding-top:3px}
+
+/* Projects */
+.project{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;border-top:1px solid var(--line);padding:28px 0}
+.project:first-of-type{margin-top:28px}
+.project p{margin-bottom:8px}
+.project>div:last-child{transition:transform .2s ease}
+.project:hover>div:last-child{transform:translateX(10px)}
+.project:hover .label{color:var(--blue)}
+.tools{color:var(--soft);font-size:15px}
+.more{border-top:1px solid var(--line);padding-top:22px;color:var(--soft)}
+
+/* Shop log */
+.shop{background:var(--panel);color:var(--panel-ink);border-radius:10px;padding:40px;margin-top:72px;scroll-margin-top:24px}
+.shop a{color:var(--yellow)}
+.shop .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:26px}
+.shop h3{font-size:18px}
+.shop ul{margin:0 0 24px;padding-left:20px}
+#log{list-style:none;padding:0;margin:0;font:400 14px/1.5 "JetBrains Mono",ui-monospace,monospace}
+#log li{border-top:1px solid var(--panel-line);padding:10px 0}
+#log time{display:block;color:var(--panel-soft)}
+#log-note{color:var(--panel-soft);font-size:15px;margin-top:12px}
+
+/* Lists */
+.row{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;border-top:1px solid var(--line);padding:18px 0}
+.row>:first-child{color:var(--soft)}
+.row h3{font-size:18px;margin-bottom:4px}
+.row p{margin:0;color:var(--soft)}
+.rows{margin-top:24px}
+.links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:22px;font-weight:500}
+footer{padding:72px 0 40px;color:var(--soft);font-size:15px}
+
+@media(max-width:860px){
+  .wrap{padding-left:20px;padding-right:20px}
+  section{padding-top:56px}
+  .top{align-items:flex-start}
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:20px}
+  .project,.row{grid-template-columns:1fr;gap:8px}
+  .shop{padding:28px 20px;margin-top:56px}
+  .shop .cols{grid-template-columns:1fr;gap:8px}
+  h2{font-size:29px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project>div:last-child{transition:none}.project:hover>div:last-child{transform:none}}
