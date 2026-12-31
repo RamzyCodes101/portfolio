@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abubakar Sidique Tamim (Ramzy) | Web developer in Accra</title>
+<meta name="description" content="Web developer in Accra building websites, online stores and back-end systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a><a href="#shop">Shop log</a><a href="#ai">AI</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</header>
+
+<main class="wrap">
+<div class="hero">
+  <div>
+    <h1>Abubakar Sidique Tamim</h1>
+    <p class="lead">I'm a web developer in Accra. I build websites, online stores and the back-end systems behind them.</p>
+    <p class="also">Most people call me Ramzy. Right now I'm building a Node.js back-end for shops and learning TypeScript.</p>
+  </div>
+  <div class="term">
+    <div id="out" role="log" aria-live="polite" tabindex="0" aria-label="Terminal output"></div>
+    <form class="ask" id="form"><label for="in">visitor $</label><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type a command"></form>
+    <div class="keys"><button type="button">projects</button><button type="button">shop</button><button type="button">skills</button><button type="button">ai</button><button type="button">contact</button></div>
+  </div>
+</div>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div id="list"></div>
+  <p class="more" id="more"></p>
+</section>
+
+<div class="shop" id="shop">
+  <h2>The shop back-end, as it happens</h2>
+  <p>It's early, and I'm building it in public. This list comes straight from <a href="https://github.com/RamzyCodes101/shop-backend">the code on GitHub</a>.</p>
+  <div class="cols">
+    <div>
+      <h3>Working now</h3>
+      <ul><li>A first Node.js server</li><li>Finding a product by name or ID</li><li>Listing what's in stock and what's sold out</li></ul>
+      <h3>Next</h3>
+      <ul><li>Sending the product list from the server</li><li>Saving products in a database</li><li>Recording sales</li></ul>
+      <h3>Tools I plan to use</h3>
+      <ul><li>Express, to build the API</li><li>PostgreSQL, to store products, stock and sales</li><li>React, for the screens shop owners will use</li></ul>
+    </div>
+    <div>
+      <h3>Latest commits</h3>
+      <ul id="log"></ul>
+      <p id="log-note"></p>
+    </div>
+  </div>
+</div>
+
+<section id="ai">
+  <h2>How I use AI</h2>
+  <p>I use AI tools to plan, write and review code. Some of the projects here were built with AI, and so was this page.</p>
+  <p>I choose what to build and how it should work, and I check the result. The shop back-end is different: I'm writing that code myself.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="rows">
+    <div class="row"><div>Web</div><div>HTML, CSS, JavaScript, React, Node.js, PHP, WordPress, WooCommerce and Elementor</div></div>
+    <div class="row"><div>Mobile</div><div>React Native and Expo</div></div>
+    <div class="row"><div>Databases</div><div>SQL, MySQL and MongoDB</div></div>
+    <div class="row"><div>Design and tools</div><div>Figma, Git and the terminal</div></div>
+    <div class="row"><div>I'm learning</div><div>TypeScript</div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="rows">
+    <div class="row"><div>Jan 2025 to now</div><div><h3>Freelance web developer</h3><p>I work directly with clients, from the first conversation to the finished website.</p></div></div>
+    <div class="row"><div>Nov 2023 to Nov 2024</div><div><h3>IT specialist, National Service Registration Office</h3><p>I helped staff and users with login, data entry and system problems.</p></div></div>
+    <div class="row"><div>Apr to Aug 2023</div><div><h3>Web developer, Nafcom Technology</h3><p>I built client web pages with PHP and MySQL, and learned React Native, Expo and Figma on the job.</p></div></div>
+    <div class="row"><div>2019 to 2023</div><div><h3>BSc Information Technology Management</h3><p>University of Professional Studies, Accra</p></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Have a project in mind, or want to build something together? I'd like to hear from you.</p>
+  <div class="links" id="links"></div>
+</section>
+<footer>Thanks for visiting. Ramzy, Accra.</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
